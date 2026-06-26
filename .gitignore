@@ -1,0 +1,16 @@
+# Dataset
+AIML Dataset.csv
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual Environment
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
